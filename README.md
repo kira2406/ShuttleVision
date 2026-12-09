@@ -12,6 +12,14 @@ Given a badminton match video, ShuttleVision produces a side-by-side video: the 
 - **Output:** `heatmap.mp4`, original footage alongside the generated heatmap (1024x768, 30 fps)
 - **Intermediate outputs:** player bounding boxes, player positions projected onto a 2D top-view court, and court keypoints detected from the first frame
 
+## Demo
+
+<p align="center">
+  <img src="Code/output/output_video.gif" alt="Demo animation" width="600" />
+  <br />
+  <em>A sample demo of heatmap generation on badminton footage</em>
+</p>
+
 ## How it works
 
 The pipeline has four stages.
