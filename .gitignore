@@ -1,0 +1,102 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments & dependency caches
+.venv/
+venv/
+ENV/
+env/
+conda-meta/
+.python-version
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebook & IPython
+.ipynb_checkpoints/
+*_checkpoint.ipynb
+*/.ipynb_checkpoints/*
+
+# ML data, models, weights, and outputs
+data/
+datasets/
+raw/
+processed/
+models/
+checkpoints/
+weights/
+artifacts/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.tflite
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.arrow
+*.csv
+*.tsv
+
+# Experiment tracking & logs
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+runs/
+logs/
+*.log
+*.tfevents.*
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS & Windows
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
