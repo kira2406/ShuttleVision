@@ -2,7 +2,7 @@
 
 ShuttleVision detects players in badminton match footage, maps their positions onto a top-down view of the court, and generates a player movement heatmap video. It is built to help athletes and coaches see court coverage, positioning, and gameplay tendencies from real match video.
 
-Course project for **CSE 573: Computer Vision and Image Processing**, University at Buffalo. Author: **Kushwanth Parameshwaraiah** (kushwant@buffalo.edu).
+Author: **Kushwanth Parameshwaraiah**.
 
 ## Demo
 
@@ -161,4 +161,4 @@ Player detection training used a publicly available badminton player detection d
 
 ## Author
 
-Kushwanth Parameshwaraiah — Master's in Computer Science, University at Buffalo. Contact: kushwant@buffalo.edu
+Kushwanth Parameshwaraiah
