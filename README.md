@@ -4,12 +4,6 @@ ShuttleVision detects players in badminton match footage, maps their positions o
 
 Author: **Kushwanth Parameshwaraiah**.
 
-## Demo
-
-![ShuttleVision demo: original footage alongside the generated heatmap](Code/output/sample_clip/demo.gif)
-
-*The demo GIF is not in the repo yet. Place the GIF of the final output at `Code/output/sample_clip/demo.gif` and it will render here.*
-
 ## What it does
 
 Given a badminton match video, ShuttleVision produces a side-by-side video: the original footage next to a top-down court view with a live heatmap of each player's movement.
